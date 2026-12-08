@@ -1,0 +1,10 @@
+# Lean build artifacts
+.lake/
+*.olean
+*.ilean
+*.trace
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
